@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_page">#0D1117</color>
+    <color name="bg_card">#161B22</color>
+    <color name="stroke_card">#293241</color>
+    <color name="bg_hero_on">#241D0E</color>
+    <color name="stroke_hero_on">#B45309</color>
+
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_section">#CBD5E1</color>
+
+    <color name="accent_primary">#60A5FA</color>
+    <color name="accent_on">#FBBF24</color>
+    <color name="accent_on_dark">#F59E0B</color>
+    <color name="accent_off_btn">#263042</color>
+    <color name="accent_off_icon">#CBD5E1</color>
+    <color name="badge_ok_bg">#143523</color>
+    <color name="badge_ok_text">#4ADE80</color>
+    <color name="badge_warn_bg">#3A290D</color>
+    <color name="badge_warn_text">#FBBF24</color>
+    <color name="badge_muted_bg">#263042</color>
+    <color name="badge_muted_text">#94A3B8</color>
+    <color name="chip_bg">#1E293B</color>
+    <color name="chip_text">#93C5FD</color>
+    <color name="divider">#232B38</color>
+
+    <color name="widget_bg_active">#D97706</color>
+    <color name="widget_bg_inactive">#1E242E</color>
+    <color name="widget_stroke_inactive">#334155</color>
+    <color name="widget_text_active">#FFFFFF</color>
+    <color name="widget_subtext_active">#FEF3C7</color>
+    <color name="widget_text_inactive">#F1F5F9</color>
+    <color name="widget_subtext_inactive">#94A3B8</color>
+    <color name="widget_icon_on">#FFFFFF</color>
+    <color name="widget_icon_off">#CBD5E1</color>
+
+    <color name="ic_launcher_bg">#D97706</color>
+</resources>

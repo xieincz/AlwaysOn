@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">屏幕常亮</string>
+    <string name="tile_label">屏幕常亮</string>
+    <string name="xposed_module_description">轻量级屏幕常亮工具，支持 system_server 系统级常亮与防杀后台 Hook</string>
+
+    <!-- Status -->
+    <string name="status_on">已开启</string>
+    <string name="status_off">已关闭</string>
+    <string name="hero_status_on">屏幕常亮已开启</string>
+    <string name="hero_status_off">屏幕常亮已关闭</string>
+    <string name="hero_tap_to_turn_on">点击按钮保持屏幕常亮不熄屏</string>
+    <string name="hero_active_info">当前生效：%1$s</string>
+    <string name="hero_active_timer_info">剩余 %1$d 分钟 · %2$s</string>
+    <string name="tile_subtitle_timer">剩 %1$d 分钟</string>
+    <string name="ram_readout">内存占用：%1$s</string>
+    <string name="ram_zero_lsp">零驻留模式（LSPosed system_server）</string>
+    <string name="ram_mb_format">约 %.1f MB PSS</string>
+
+    <!-- Actions / Quick setup -->
+    <string name="action_turn_off">关闭常亮</string>
+    <string name="btn_add_tile">+ 添加磁贴</string>
+    <string name="btn_pin_widget_small">+ 1×1 小部件</string>
+    <string name="btn_pin_widget_wide">+ 2×1 小部件</string>
+    <string name="toast_on">屏幕常亮已开启</string>
+    <string name="toast_off">屏幕常亮已关闭</string>
+    <string name="toast_tile_manual">请下拉通知中心点击“编辑”，将“屏幕常亮”磁贴拖入面板</string>
+    <string name="toast_tile_added">磁贴已添加到通知中心</string>
+    <string name="toast_widget_unsupported">当前桌面不支持一键添加，请在桌面长按空白处从小部件列表添加</string>
+    <string name="toast_widget_requested">已请求添加桌面小部件</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_toggle_short">切换常亮</string>
+    <string name="shortcut_toggle_long">切换屏幕常亮</string>
+    <string name="shortcut_on_short">开启常亮</string>
+    <string name="shortcut_on_long">开启屏幕常亮</string>
+    <string name="shortcut_off_short">关闭常亮</string>
+    <string name="shortcut_off_long">关闭屏幕常亮</string>
+
+    <!-- Widgets -->
+    <string name="widget_small_label">屏幕常亮 (1×1)</string>
+    <string name="widget_small_desc">极简 1×1 桌面开关，一键切换屏幕常亮</string>
+    <string name="widget_wide_label">屏幕常亮 (2×1)</string>
+    <string name="widget_wide_desc">带文字状态的 2×1 桌面开关</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">屏幕常亮前台服务</string>
+    <string name="notif_channel_desc">开启屏幕常亮前台服务时的静默常驻通知</string>
+    <string name="notif_title_active">屏幕常亮运行中</string>
+    <string name="notif_text_active">生效方案：%1$s</string>
+    <string name="notif_text_timer">剩余 %1$d 分钟 · %2$s</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_service_label">屏幕常亮保活（可选）</string>
+    <string name="accessibility_service_desc">可选的零事件轻量无障碍服务，仅用于借助系统绑定抵抗 MIUI/ColorOS 等激进杀后台，不监听任何界面内容或用户输入。</string>
+
+    <!-- Section: Behavior -->
+    <string name="section_behavior">基础行为</string>
+    <string name="pref_auto_disable_title">手动熄屏自动关闭</string>
+    <string name="pref_auto_disable_desc">按下电源键手动熄屏后自动取消常亮；关闭此项则下次亮屏后继续保持常亮</string>
+    <string name="pref_allow_dim_title">允许变暗省电模式</string>
+    <string name="pref_allow_dim_desc">空闲时允许屏幕变暗但不熄屏；关闭则始终维持当前正常亮度</string>
+    <string name="pref_timer_title">定时自动关闭</string>
+    <string name="pref_timer_forever">永久常亮（直到手动关闭）</string>
+    <string name="pref_timer_minutes">%1$d 分钟后关闭</string>
+    <string name="pref_low_battery_title">低电量自动停止屏幕常亮</string>
+    <string name="pref_low_battery_off">关闭</string>
+    <string name="pref_low_battery_pct">电量 ≤ %1$d%% 且未充电时关闭</string>
+    <string name="pref_language_title">应用语言</string>
+    <string name="lang_system">跟随系统</string>
+    <string name="lang_zh">简体中文</string>
+    <string name="lang_en">English</string>
+
+    <!-- Section: Keep-Screen-On Mechanisms -->
+    <string name="section_mechanisms">常亮底层方案（可自由组合）</string>
+    <string name="pref_lsp_power_title">LSPosed 系统级常亮（零内存）</string>
+    <string name="pref_lsp_power_desc">直接 Hook system_server 的 PowerManagerService，彻底免疫一切杀后台且无需 App 驻留</string>
+    <string name="lsp_status_ready">已激活 · %1$s %2$s (API %3$d · 系统框架)</string>
+    <string name="lsp_status_no_scope">已连接 · %1$s %2$s（尚未勾选“系统框架”）</string>
+    <string name="lsp_status_inactive">未检测到 LSPosed 模块激活</string>
+    <string name="btn_lsp_request_scope">申请勾选系统框架</string>
+    <string name="btn_lsp_zero_ram_preset">切换为纯 LSPosed 零内存模式</string>
+    <string name="toast_lsp_zero_ram_applied">已切换为纯 LSPosed 零内存模式（已关闭前台服务与悬浮窗）</string>
+    <string name="toast_lsp_scope_ok">已批准系统框架作用域，如未生效请重启系统或热重载</string>
+    <string name="toast_lsp_scope_fail">作用域申请失败：%1$s</string>
+
+    <string name="pref_wakelock_title">前台服务 + WakeLock</string>
+    <string name="pref_wakelock_desc">通用兼容方案，附带静默状态栏通知与一键关闭按钮</string>
+    <string name="btn_grant_notif">授予通知权限</string>
+
+    <string name="pref_timeout_title">系统熄屏超时接管</string>
+    <string name="pref_timeout_desc">开启时将 screen_off_timeout 设为极大值，关闭/重启时自动恢复原值。进程被杀屏幕也不熄，零额外内存</string>
+    <string name="pref_overlay_title">1×1 透明悬浮窗保亮</string>
+    <string name="pref_overlay_desc">在 WindowManager 层添加不可见不可触摸的 FLAG_KEEP_SCREEN_ON 窗口，MIUI/ColorOS 兼容性极佳且提升进程优先级</string>
+    <string name="badge_granted">已授权</string>
+    <string name="badge_need_perm">需授权</string>
+    <string name="badge_root_write">Root 写入</string>
+    <string name="badge_enabled">已启用</string>
+    <string name="badge_disabled">未启用</string>
+
+    <!-- Section: Keep-Alive -->
+    <string name="section_keep_alive">防杀后台与保活策略</string>
+    <string name="subsection_non_root">无需 Root / LSPosed</string>
+    <string name="pref_battery_opt_title">忽略电池优化白名单</string>
+    <string name="pref_battery_opt_desc">防止系统 Doze 休眠与后台限流杀死常亮服务</string>
+    <string name="pref_oem_autostart_title">系统自启动设置</string>
+    <string name="pref_oem_autostart_desc_miui">MIUI / HyperOS：开启自启动以保障常亮服务、磁贴与小部件稳定响应</string>
+    <string name="pref_oem_autostart_desc_coloros">ColorOS：开启允许自启动与后台运行，防止 Hans 墓碑冻结</string>
+    <string name="pref_oem_autostart_desc_stock">前往应用详情检查后台电池策略设为“不受限制”</string>
+    <string name="pref_oem_battery_title">系统省电 / 后台冻结策略</string>
+    <string name="pref_oem_battery_desc_miui">MIUI / HyperOS：前往神隐模式/省电策略设为“无限制”</string>
+    <string name="pref_oem_battery_desc_coloros">ColorOS：前往耗电管理允许完全后台行为</string>
+    <string name="pref_oem_battery_desc_stock">前往系统电池优化管理列表</string>
+    <string name="pref_watchdog_title">定时看门狗自检恢复</string>
+    <string name="pref_watchdog_desc">仅在常亮开启时低频自检（Alarm + Job），服务被杀后尝试自动拉活；关闭常亮后零唤醒</string>
+    <string name="pref_exclude_recents_title">从最近任务隐藏</string>
+    <string name="pref_exclude_recents_desc">如需在 MIUI/ColorOS 多任务界面下拉加锁，请保持此项关闭</string>
+    <string name="pref_accessibility_title">无障碍保活服务（可选）</string>
+    <string name="pref_accessibility_desc">零事件轻量服务，利用系统强绑定抵抗激进杀后台，默认关闭按需启用</string>
+
+    <!-- Section: Root -->
+    <string name="subsection_root">Root 增强方案（KernelSU / Magisk）</string>
+    <string name="pref_root_enable_title">启用 Root 增强</string>
+    <string name="pref_root_enable_desc">通过 Root 一键放行后台白名单、调低 OOM 优先级与直接写入系统设置</string>
+    <string name="root_status_ok">Root 已就绪 (uid=0)</string>
+    <string name="root_status_no">未检测到 Root 或未授权</string>
+    <string name="btn_root_whitelist">Root 一键放行后台与权限</string>
+    <string name="toast_root_whitelist_ok">Root 后台放行与授权已完成（%1$s）</string>
+    <string name="toast_root_whitelist_fail">Root 执行失败：%1$s</string>
+    <string name="pref_root_oom_title">Root 进程 OOM 防杀保护</string>
+    <string name="pref_root_oom_desc">常亮运行期间将进程 oom_score_adj 调低至 -800，降低被系统查杀概率</string>
+    <string name="pref_root_timeout_title">Root 直接修改系统超时</string>
+    <string name="pref_root_timeout_desc">通过 Root 直接写入 screen_off_timeout，无需手动开启修改系统设置权限</string>
+
+    <!-- Section: LSPosed Anti-Kill -->
+    <string name="subsection_lsposed">LSPosed 防杀增强</string>
+    <string name="pref_lsp_antikill_title">系统层防查杀 / 防冻结 Hook</string>
+    <string name="pref_lsp_antikill_desc">拦截 CachedAppOptimizer、killBackgroundProcesses、MIUI ProcessKiller 与 ColorOS Hans，仅保护本应用</string>
+
+    <string name="rom_miui">MIUI / HyperOS</string>
+    <string name="rom_coloros">ColorOS</string>
+    <string name="rom_stock">原生 Android</string>
+</resources>

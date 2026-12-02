@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="static_toggle"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_toggle"
+        android:shortcutShortLabel="@string/shortcut_toggle_short"
+        android:shortcutLongLabel="@string/shortcut_toggle_long">
+        <intent
+            android:action="com.alwayson.screen.SHORTCUT_TOGGLE"
+            android:targetPackage="com.alwayson.screen"
+            android:targetClass="com.alwayson.screen.ui.ShortcutTrampolineActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="static_on"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_on"
+        android:shortcutShortLabel="@string/shortcut_on_short"
+        android:shortcutLongLabel="@string/shortcut_on_long">
+        <intent
+            android:action="com.alwayson.screen.SHORTCUT_ON"
+            android:targetPackage="com.alwayson.screen"
+            android:targetClass="com.alwayson.screen.ui.ShortcutTrampolineActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="static_off"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_off"
+        android:shortcutShortLabel="@string/shortcut_off_short"
+        android:shortcutLongLabel="@string/shortcut_off_long">
+        <intent
+            android:action="com.alwayson.screen.SHORTCUT_OFF"
+            android:targetPackage="com.alwayson.screen"
+            android:targetClass="com.alwayson.screen.ui.ShortcutTrampolineActivity" />
+    </shortcut>
+</shortcuts>

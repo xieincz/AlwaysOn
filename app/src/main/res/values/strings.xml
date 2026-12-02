@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AlwaysOn</string>
+    <string name="tile_label">AlwaysOn</string>
+    <string name="xposed_module_description">Lightweight keep-screen-on utility with system_server hook and anti-kill protection</string>
+
+    <!-- Status -->
+    <string name="status_on">On</string>
+    <string name="status_off">Off</string>
+    <string name="hero_status_on">Screen Kept Awake</string>
+    <string name="hero_status_off">Screen Timeout Normal</string>
+    <string name="hero_tap_to_turn_on">Tap button to keep screen awake</string>
+    <string name="hero_active_info">Active: %1$s</string>
+    <string name="hero_active_timer_info">%1$d min left · %2$s</string>
+    <string name="tile_subtitle_timer">%1$d min</string>
+    <string name="ram_readout">Memory: %1$s</string>
+    <string name="ram_zero_lsp">0-RAM Mode (LSPosed system_server)</string>
+    <string name="ram_mb_format">~%.1f MB PSS</string>
+
+    <!-- Actions / Quick setup -->
+    <string name="action_turn_off">Turn Off</string>
+    <string name="btn_add_tile">+ Quick Tile</string>
+    <string name="btn_pin_widget_small">+ 1×1 Widget</string>
+    <string name="btn_pin_widget_wide">+ 2×1 Widget</string>
+    <string name="toast_on">AlwaysOn enabled</string>
+    <string name="toast_off">AlwaysOn disabled</string>
+    <string name="toast_tile_manual">Pull down Quick Settings and tap Edit to add AlwaysOn tile</string>
+    <string name="toast_tile_added">Quick Settings tile added</string>
+    <string name="toast_widget_unsupported">Your launcher does not support pinning widgets automatically; add it from the launcher widget picker</string>
+    <string name="toast_widget_requested">Widget pin request sent</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_toggle_short">Toggle</string>
+    <string name="shortcut_toggle_long">Toggle AlwaysOn</string>
+    <string name="shortcut_on_short">Turn On</string>
+    <string name="shortcut_on_long">Turn On AlwaysOn</string>
+    <string name="shortcut_off_short">Turn Off</string>
+    <string name="shortcut_off_long">Turn Off AlwaysOn</string>
+
+    <!-- Widgets -->
+    <string name="widget_small_label">AlwaysOn (1×1)</string>
+    <string name="widget_small_desc">Compact 1×1 button to toggle AlwaysOn</string>
+    <string name="widget_wide_label">AlwaysOn (2×1)</string>
+    <string name="widget_wide_desc">2×1 status card to toggle AlwaysOn</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">Keep Screen On Service</string>
+    <string name="notif_channel_desc">Silent persistent notification while AlwaysOn foreground service is active</string>
+    <string name="notif_title_active">Screen is kept awake</string>
+    <string name="notif_text_active">Active via %1$s</string>
+    <string name="notif_text_timer">%1$d min left · %2$s</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_service_label">AlwaysOn Keep-Alive (Optional)</string>
+    <string name="accessibility_service_desc">Optional zero-event service solely used to help prevent aggressive OEM background killers from terminating AlwaysOn. Does not read screen content or observe user input.</string>
+
+    <!-- Section: Behavior -->
+    <string name="section_behavior">Behavior</string>
+    <string name="pref_auto_disable_title">Auto-off on manual screen off</string>
+    <string name="pref_auto_disable_desc">Automatically disable AlwaysOn when you press the power button; turn off to resume on next unlock</string>
+    <string name="pref_allow_dim_title">Allow screen dim (Power Saving)</string>
+    <string name="pref_allow_dim_desc">Let the display dim when idle without turning off; disable to keep full normal brightness</string>
+    <string name="pref_timer_title">Auto-off timer</string>
+    <string name="pref_timer_forever">Indefinite (Until turned off)</string>
+    <string name="pref_timer_minutes">%1$d minutes</string>
+    <string name="pref_low_battery_title">Low battery protection</string>
+    <string name="pref_low_battery_off">Disabled</string>
+    <string name="pref_low_battery_pct">Turn off at ≤ %1$d%% (not charging)</string>
+    <string name="pref_language_title">Language</string>
+    <string name="lang_system">Follow System</string>
+    <string name="lang_zh">简体中文</string>
+    <string name="lang_en">English</string>
+
+    <!-- Section: Keep-Screen-On Mechanisms -->
+    <string name="section_mechanisms">Keep-Screen-On Engines</string>
+    <string name="pref_lsp_power_title">LSPosed System Hook (0-RAM)</string>
+    <string name="pref_lsp_power_desc">Hooks PowerManagerService in system_server directly. Immune to background killers with 0 persistent app RAM</string>
+    <string name="lsp_status_ready">Active · %1$s %2$s (API %3$d · system)</string>
+    <string name="lsp_status_no_scope">Connected · %1$s %2$s (System Framework not scoped)</string>
+    <string name="lsp_status_inactive">LSPosed module not active</string>
+    <string name="btn_lsp_request_scope">Request System Scope</string>
+    <string name="btn_lsp_zero_ram_preset">Apply Pure LSPosed 0-RAM Mode</string>
+    <string name="toast_lsp_zero_ram_applied">Switched to Pure LSPosed 0-RAM Mode (FGS &amp; Overlay disabled)</string>
+    <string name="toast_lsp_scope_ok">System scope approved — reboot or hot-reload if needed</string>
+    <string name="toast_lsp_scope_fail">Scope request failed: %1$s</string>
+
+    <string name="pref_wakelock_title">Foreground Service + WakeLock</string>
+    <string name="pref_wakelock_desc">Universal method with a silent notification and quick Turn Off button</string>
+    <string name="btn_grant_notif">Grant Notification Permission</string>
+
+    <string name="pref_timeout_title">System Timeout Override</string>
+    <string name="pref_timeout_desc">Sets screen_off_timeout to maximum while active and restores original value on turn-off/reboot. Survives app kills with 0 RAM</string>
+    <string name="pref_overlay_title">1×1 Transparent Overlay</string>
+    <string name="pref_overlay_desc">Invisible non-touchable FLAG_KEEP_SCREEN_ON window. Very reliable on MIUI &amp; ColorOS and raises process priority</string>
+    <string name="badge_granted">Granted</string>
+    <string name="badge_need_perm">Permission needed</string>
+    <string name="badge_root_write">Via Root</string>
+    <string name="badge_enabled">Enabled</string>
+    <string name="badge_disabled">Not enabled</string>
+
+    <!-- Section: Keep-Alive -->
+    <string name="section_keep_alive">Keep-Alive &amp; Anti-Kill</string>
+    <string name="subsection_non_root">Standard (No Root Required)</string>
+    <string name="pref_battery_opt_title">Ignore Battery Optimizations</string>
+    <string name="pref_battery_opt_desc">Exempts AlwaysOn from Android Doze and background restrictions</string>
+    <string name="pref_oem_autostart_title">OEM Auto-Start Settings</string>
+    <string name="pref_oem_autostart_desc_miui">MIUI / HyperOS: Allow Auto-Start so background service and widgets stay responsive</string>
+    <string name="pref_oem_autostart_desc_coloros">ColorOS: Allow Auto-Start &amp; Background Activity to prevent Hans freezing</string>
+    <string name="pref_oem_autostart_desc_stock">Open app info to check unrestricted background battery settings</string>
+    <string name="pref_oem_battery_title">OEM Background Battery Policy</string>
+    <string name="pref_oem_battery_desc_miui">MIUI / HyperOS: Set Battery Saver to "No restrictions"</string>
+    <string name="pref_oem_battery_desc_coloros">ColorOS: Allow background running and disable auto-freeze</string>
+    <string name="pref_oem_battery_desc_stock">Open system battery optimization list</string>
+    <string name="pref_watchdog_title">Periodic Watchdog Recovery</string>
+    <string name="pref_watchdog_desc">Low-overhead Alarm + Job self-check while active to restore service if killed (0 wakeups when off)</string>
+    <string name="pref_exclude_recents_title">Hide from Recents</string>
+    <string name="pref_exclude_recents_desc">Keep OFF if you want to lock the app card in MIUI/ColorOS Recents</string>
+    <string name="pref_accessibility_title">Accessibility Keep-Alive (Optional)</string>
+    <string name="pref_accessibility_desc">Zero-event service that uses system binding to resist aggressive killers. Default OFF</string>
+
+    <!-- Section: Root -->
+    <string name="subsection_root">Root Enhancements (KernelSU / Magisk)</string>
+    <string name="pref_root_enable_title">Enable Root Mode</string>
+    <string name="pref_root_enable_desc">Use root shell for one-tap whitelisting, OOM protection, and direct system settings</string>
+    <string name="root_status_ok">Root ready (uid=0)</string>
+    <string name="root_status_no">Root not detected / not granted</string>
+    <string name="btn_root_whitelist">One-Tap Root Whitelist &amp; Permissions</string>
+    <string name="toast_root_whitelist_ok">Root whitelist applied (%1$s)</string>
+    <string name="toast_root_whitelist_fail">Root access failed: %1$s</string>
+    <string name="pref_root_oom_title">Root OOM Score Protection</string>
+    <string name="pref_root_oom_desc">Lowers process oom_score_adj to -800 while active to resist memory killers</string>
+    <string name="pref_root_timeout_title">Root Direct Timeout Write</string>
+    <string name="pref_root_timeout_desc">Modify screen_off_timeout via root without manually granting WRITE_SETTINGS</string>
+
+    <!-- Section: LSPosed Anti-Kill -->
+    <string name="subsection_lsposed">LSPosed Anti-Kill</string>
+    <string name="pref_lsp_antikill_title">System Anti-Kill &amp; Anti-Freeze Hook</string>
+    <string name="pref_lsp_antikill_desc">Hooks CachedAppOptimizer, killBackgroundProcesses, MIUI ProcessKiller &amp; ColorOS Hans to protect AlwaysOn only</string>
+
+    <string name="rom_miui">MIUI / HyperOS</string>
+    <string name="rom_coloros">ColorOS</string>
+    <string name="rom_stock">Android</string>
+</resources>

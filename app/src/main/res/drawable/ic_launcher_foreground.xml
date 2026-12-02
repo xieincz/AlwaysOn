@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Center sun disc: radius 11.6 centered at (54, 54) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,42.4 A11.6,11.6 0 1,0 54,65.6 A11.6,11.6 0 1,0 54,42.4 Z" />
+    <!-- 4 cardinal rays: uniform gap 4.4, visual length 9.0, rounded caps -->
+    <path
+        android:pathData="M54,31.2 L54,35.8 M54,72.2 L54,76.8 M31.2,54 L35.8,54 M72.2,54 L76.8,54"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.4" />
+    <!-- 4 diagonal rays: exact 45-degree rotation around (54, 54) for perfect radial symmetry -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="45">
+        <path
+            android:pathData="M54,31.2 L54,35.8 M54,72.2 L54,76.8 M31.2,54 L35.8,54 M72.2,54 L76.8,54"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeWidth="4.4" />
+    </group>
+</vector>
